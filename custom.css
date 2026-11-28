@@ -1,0 +1,21 @@
+/* An example of styling a whole Docsify-This site with its own CSS file,
+   loaded when the site's link includes &loadCSS=custom.css
+   (link and theme colours have their own settings: link-color and theme-color) */
+
+/* Headings in a serif typeface, for a magazine-style article */
+.markdown-section h1,
+.markdown-section h2,
+.markdown-section h3 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Quotes with a tinted background and an edge in the theme colour */
+.markdown-section blockquote {
+  border-left: 4px solid var(--theme-color);
+  background: color-mix(in srgb, var(--theme-color) 8%, transparent);
+}
+
+/* Images with rounded corners */
+.markdown-section img {
+  border-radius: 8px;
+}
